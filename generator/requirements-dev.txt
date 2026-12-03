@@ -1,0 +1,4 @@
+-r requirements.txt
+pytest>=8
+# Les tests de dashboard/ (lancés depuis la racine avec pytest.ini) utilisent pandas
+pandas>=2.0,<4

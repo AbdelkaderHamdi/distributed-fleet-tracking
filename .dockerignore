@@ -1,0 +1,15 @@
+# Contexte de build du dashboard (racine du dépôt)
+.git
+.env
+.env.*
+report/
+docs/
+infra/
+*.md
+**/__pycache__/
+**/tests/
+.pytest_cache/
+*.csv
+*.html
+*.png
+*.zip

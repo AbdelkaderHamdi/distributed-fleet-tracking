@@ -1,0 +1,32 @@
+# Secrets (ne jamais versionner)
+.env
+.env.*
+!.env.example
+secrets/
+
+# Sauvegardes et données
+backups/
+*.gz
+*.archive
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.pytest_cache/
+
+# Éditeurs et système
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Fichiers temporaires de build_routes.py
+*.tmp
+# Essais de scripts (pas des mesures officielles)
+report/explain/test-*/
+# Sortie brute de la sonde (déjà recopiée dans <scenario>.log)
+report/data/failover/*.probe.log
+# Première série de pannes, remplacée (noms horodatés)
+report/data/failover/*-run[0-9]-[0-9]*.json
